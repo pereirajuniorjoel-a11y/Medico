@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Vida & Saúde | Atendimento Médico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho e Menu -->
+    <header>
+        <div class="container nav-container">
+            <h1 class="logo">Vida<span>&</span>Saúde</h1>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#especialidades">Especialidades e Valores</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#contato" class="btn-nav">Agendar Consulta</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Banner) -->
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <h2>Cuidando da sua saúde com excelência e humanidade.</h2>
+            <p>Contamos com uma equipe multidisciplinar e tecnologia de ponta para oferecer o melhor diagnóstico e tratamento para você e sua família.</p>
+            <a href="#contato" class="btn-principal">Marcar Consulta Agora</a>
+        </div>
+    </section>
+
+    <!-- Seção de Especialidades e Preços -->
+    <section id="especialidades" class="especialidades">
+        <div class="container">
+            <h2 class="titulo-secao">Especialidades e Valores Particulares</h2>
+            <div class="grid-cards">
+                <div class="card">
+                    <h3>Cardiologia</h3>
+                    <p>Prevenção, diagnóstico e tratamento completo de doenças do coração e do sistema circulatório.</p>
+                    <div class="preco-box">
+                        <span class="valor">R$ 250,00</span>
+                        <span class="detalhe">Consulta + Eletrocardiograma</span>
+                    </div>
+                    <a href="#contato" class="btn-card">Agendar</a>
+                </div>
+
+                <div class="card">
+                    <h3>Pediatria</h3>
+                    <p>Acompanhamento médico dedicado ao crescimento saudável de bebês, crianças e adolescentes.</p>
+                    <div class="preco-box">
+                        <span class="valor">R$ 200,00</span>
+                        <span class="detalhe">Consulta + Retorno em 15 dias</span>
+                    </div>
+                    <a href="#contato" class="btn-card">Agendar</a>
+                </div>
+
+                <div class="card">
+                    <h3>Dermatologia</h3>
+                    <p>Cuidados clínicos e estéticos para a saúde da sua pele, cabelos e unhas.</p>
+                    <div class="preco-box">
+                        <span class="valor">R$ 230,00</span>
+                        <span class="detalhe">Avaliação clínica completa</span>
+                    </div>
+                    <a href="#contato" class="btn-card">Agendar</a>
+                </div>
+
+                <div class="card">
+                    <h3>Clínica Geral</h3>
+                    <p>Check-ups periódicos, medicina preventiva e encaminhamento especializado.</p>
+                    <div class="preco-box">
+                        <span class="valor">R$ 150,00</span>
+                        <span class="detalhe">Consulta + Pedido de exames</span>
+                    </div>
+                    <a href="#contato" class="btn-card">Agendar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Nós -->
+    <section id="sobre" class="sobre">
+        <div class="container sobre-content">
+            <div class="sobre-texto">
+                <h2 class="titulo-secao">Por que escolher a Vida & Saúde?</h2>
+                <p>Com mais de 15 anos de experiência, nossa clínica foi projetada para oferecer conforto, agilidade e acolhimento desde a recepção até o consultório.</p>
+                <ul>
+                    <li>✔ Atendimento humanizado e sem pressa</li>
+                    <li>✔ Exames laboratoriais e de imagem no mesmo local</li>
+                    <li>✔ Valores acessíveis no particular e aceitamos convênios</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato / Agendamento -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2 class="titulo-secao">Agende sua Consulta</h2>
+            <form class="form-agendamento">
+                <input type="text" placeholder="Seu Nome Completo" required>
+                <input type="tel" placeholder="Seu Telefone / WhatsApp" required>
+                
+                <select required>
+                    <option value="" disabled selected>Escolha a Especialidade e o Valor</option>
+                    <option value="clinica-geral">Clínica Geral — R$ 150,00</option>
+                    <option value="pediatria">Pediatria — R$ 200,00</option>
+                    <option value="dermatologia">Dermatologia — R$ 230,00</option>
+                    <option value="cardiologia">Cardiologia — R$ 250,00</option>
+                    <option value="convenio">Atendimento via Convênio Médico</option>
+                </select>
+
+                <select required>
+                    <option value="" disabled selected>Forma de Pagamento</option>
+                    <option value="pix">PIX (5% de desconto na recepção)</option>
+                    <option value="cartao">Cartão de Crédito / Débito (até 3x)</option>
+                    <option value="dinheiro">Dinheiro</option>
+                    <option value="convenio">Guia do Convênio</option>
+                </select>
+
+                <button type="submit" class="btn-principal">Confirmar Pré-Agendamento</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Clínica Vida & Saúde. Todos os direitos reservados.</p>
+            <p>Av. Principal, 1000 - Centro | Tel: (11) 99999-9999</p>
+        </div>
+    </footer>
+
+</body>
+</html>
